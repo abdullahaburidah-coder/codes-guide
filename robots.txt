@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdullahaburidah-coder.github.io/codes-guide/sitemap.xml
